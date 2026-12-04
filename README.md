@@ -47,13 +47,13 @@ First, compute how likely a language model is to abstain (respond with "NO-RESPO
 python src/compute_abstention_probability.py \
   --input data/sample_dataset.json \
   --output data/dataset_with_scores.json \
-  --model_id meta-llama/Llama-3.2-3B-Instruct \
+  --model_id meta-llama/Llama-3.2-3B-Instruct
 ```
 
 **Arguments:**
 - `--input`: Input JSON file with questions and passages (look at sample_dataset.json to see an example)
 - `--output`: Output file to save results
-- `--mode_id`: Hugging Face model name
+- `--model_id`: Hugging Face model name
 - `--device`: Device to use (auto, cuda, cpu) [default: auto]
 - `--dtype`: Model precision (float16, bfloat16, float32) [default: float16]
 
@@ -65,7 +65,7 @@ Then, combine relevance labels (we assume you have already collected passage rel
 python src/compute_udcg_scores.py \
   --input data/dataset_with_scores.json \
   --output data/dataset_with_udcg.json \
-  --model_id meta-llama/Llama-3.2-3B-Instruct \
+  --model_id meta-llama/Llama-3.2-3B-Instruct
 ```
 
 **Arguments:**
@@ -140,7 +140,7 @@ After running both scripts, each item will have:
   "question": "...",
   "passages": [...],
   "udcg": {
-    "meta-llama/Llama-3.2-3B-Instruct": 0.4521,
+    "meta-llama/Llama-3.2-3B-Instruct": 0.4521
   }
 }
 ```
