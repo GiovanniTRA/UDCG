@@ -1,6 +1,12 @@
-# UDCG: Utility and Distraction-aware Cumulative Gain
+# Redefining Retrieval Evaluation in the Era of LLMs
 
-This repository contains code to compute UDCG (Utility and Distraction-aware Cumulative Gain), a metric for evaluating context quality in question-answering tasks with language models.
+[![Paper](https://img.shields.io/badge/ACL%20Anthology-EACL%202026-red)](https://aclanthology.org/2026.eacl-long.391/)
+
+This is the official repository of the paper [**Redefining Retrieval Evaluation in the Era of LLMs**](https://aclanthology.org/2026.eacl-long.391/), published at EACL 2026 (Long Papers).
+
+*Giovanni Trappolini, Florin Cuconasu, Simone Filice, Yoelle Maarek, Fabrizio Silvestri*
+
+It contains the code to compute UDCG (Utility and Distraction-aware Cumulative Gain), the metric proposed in the paper for evaluating context quality in question-answering tasks with language models.
 
 ## Overview
 
@@ -8,23 +14,6 @@ The UDCG metric evaluates how well a set of passages will help a language model 
 
 1. **Relevance labels** - which passages contain the answer
 2. **Utility scores** - how passages are expected to help the LLM to answer the query
-
-
-## Citation
-
-If you use this code in your research, please cite our paper:
-**"Redefining Retrieval Evaluation in the Era of LLMs"**
-```bibtex
-@misc{trappolini2025redefiningretrievalevaluationera,
-      title={Redefining Retrieval Evaluation in the Era of LLMs}, 
-      author={Giovanni Trappolini and Florin Cuconasu and Simone Filice and Yoelle Maarek and Fabrizio Silvestri},
-      year={2025},
-      eprint={2510.21440},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2510.21440}, 
-}
-```
 
 ## Installation
 
@@ -205,3 +194,30 @@ The code works with any Hugging Face causal language model that supports chat te
 - `Qwen/Qwen2.5-7B-Instruct`
 
 For questions or issues, please open an issue on GitHub.
+
+## Citation
+
+If you use this code in your research, please cite our paper:
+
+```bibtex
+@inproceedings{trappolini-etal-2026-redefining,
+    title = "Redefining Retrieval Evaluation in the Era of {LLM}s",
+    author = "Trappolini, Giovanni  and
+      Cuconasu, Florin  and
+      Filice, Simone  and
+      Maarek, Yoelle  and
+      Silvestri, Fabrizio",
+    editor = "Demberg, Vera  and
+      Inui, Kentaro  and
+      Marquez, Llu{\'i}s",
+    booktitle = "Proceedings of the 19th Conference of the {E}uropean Chapter of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+    month = mar,
+    year = "2026",
+    address = "Rabat, Morocco",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.eacl-long.391/",
+    doi = "10.18653/v1/2026.eacl-long.391",
+    pages = "8359--8375",
+    ISBN = "979-8-89176-380-7"
+}
+```
